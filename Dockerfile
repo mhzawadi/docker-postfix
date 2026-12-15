@@ -1,4 +1,4 @@
-FROM alpine:3.23
+FROM alpine:3.25
 
 ENV POSTFIX_SMTP_TLS_SECURITY_LEVEL=may
 
